@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MMN Nilanga 12th Batch 2012-13 - Data Collection</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            backdrop-filter: blur(10px);
+        }
+
+        .header {
+            background: linear-gradient(135deg, #ff6b6b, #ee5a24);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .batch-info {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 15px;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .batch-info h2 {
+            font-size: 1.5em;
+            margin-bottom: 5px;
+        }
+
+        .form-container {
+            padding: 40px 30px;
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: #333;
+            font-size: 1.1em;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"] {
+            width: 100%;
+            padding: 15px;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            background: #f8f9fa;
+        }
+
+        input[type="text"]:focus,
+        input[type="email"]:focus,
+        input[type="tel"]:focus {
+            outline: none;
+            border-color: #667eea;
+            background: white;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+            transform: translateY(-2px);
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 18px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            font-size: 1.2em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-top: 20px;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.3);
+        }
+
+        .submit-btn:active {
+            transform: translateY(-1px);
+        }
+
+        .success-page {
+            display: none;
+            text-align: center;
+            padding: 40px 30px;
+        }
+
+        .success-page.show {
+            display: block;
+        }
+
+        .success-page h2 {
+            color: #00b894;
+            font-size: 2.5em;
+            margin-bottom: 20px;
+        }
+
+        .success-page p {
+            font-size: 1.2em;
+            color: #333;
+            margin-bottom: 30px;
+        }
+
+        .back-btn {
+            background: linear-gradient(135deg, #74b9ff, #0984e3);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 10px;
+            font-size: 1.1em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .back-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(116, 185, 255, 0.3);
+        }
+
+        .footer {
+            background: #2d3436;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+            font-size: 0.9em;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                margin: 10px;
+                border-radius: 15px;
+            }
+            
+            .header {
+                padding: 30px 20px;
+            }
+            
+            .header h1 {
+                font-size: 2em;
+            }
+            
+            .form-container {
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>स्वागत आहे!</h1>
+            <div class="batch-info">
+                <h2>MMN Nilanga 12th Batch</h2>
+                <p>2012-13</p>
+            </div>
+        </div>
+        
+        <div class="form-container">
+            <form id="dataForm">
+                <div class="form-group">
+                    <label for="fullName">पूर्ण नाव:</label>
+                    <input type="text" id="fullName" name="fullName" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="occupation">नोकरी / व्यवसाय:</label>
+                    <input type="text" id="occupation" name="occupation" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="workplace">नोकरीचे / व्यवसायाचे ठिकाण:</label>
+                    <input type="text" id="workplace" name="workplace" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="callNumber">कॉल नंबर:</label>
+                    <input type="tel" id="callNumber" name="callNumber" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="whatsappNumber">व्हॉट्सअ‍ॅप नंबर (वेगळा असल्यास):</label>
+                    <input type="tel" id="whatsappNumber" name="whatsappNumber">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">ई-मेल:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <button type="submit" class="submit-btn">माहिती सबमिट करा</button>
+            </form>
+        </div>
+
+        <div class="success-page" id="successPage">
+            <h2>✅ यशस्वी!</h2>
+            <p>तुमची माहिती यशस्वीरीत्या सबमिट झाली आहे.</p>
+            <p>धन्यवाद!</p>
+            <button class="back-btn" onclick="goBack()">नवीन एंट्री करा</button>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>Website developed by Suraj Matekar</p>
+    </div>
+
+    <script>
+        document.getElementById('dataForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Show loading state
+            const submitBtn = document.querySelector('.submit-btn');
+            const originalText = submitBtn.textContent;
+            submitBtn.textContent = 'सबमिट करत आहे...';
+            submitBtn.disabled = true;
+            
+            // Get form data
+            const formData = new FormData();
+            formData.append('fullName', document.getElementById('fullName').value);
+            formData.append('occupation', document.getElementById('occupation').value);
+            formData.append('workplace', document.getElementById('workplace').value);
+            formData.append('callNumber', document.getElementById('callNumber').value);
+            formData.append('whatsappNumber', document.getElementById('whatsappNumber').value);
+            formData.append('email', document.getElementById('email').value);
+            formData.append('timestamp', new Date().toLocaleString());
+            
+            // Submit to Google Apps Script
+            fetch('https://script.google.com/macros/s/AKfycbyYqD6wbb2tvSAXsxVt6MZGeKCDADbZ3GkEIFUOIIRfMvZbOi1yeXkIq5rMz03-7uk_/exec', {
+                method: 'POST',
+                body: formData
+            })
+            .then(response => response.text())
+            .then(result => {
+                // Hide form and show success page
+                document.querySelector('.form-container').style.display = 'none';
+                document.getElementById('successPage').classList.add('show');
+                
+                // Reset button
+                submitBtn.textContent = originalText;
+                submitBtn.disabled = false;
+            })
+            .catch(error => {
+                console.error('Error:', error);
+                alert('माहिती सबमिट करताना त्रुटी झाली. कृपया पुन्हा प्रयत्न करा.');
+                
+                // Reset button
+                submitBtn.textContent = originalText;
+                submitBtn.disabled = false;
+            });
+        });
+
+        // Function to go back to form
+        function goBack() {
+            document.querySelector('.form-container').style.display = 'block';
+            document.getElementById('successPage').classList.remove('show');
+            document.getElementById('dataForm').reset();
+        }
+
+        // Add smooth animations
+        document.addEventListener('DOMContentLoaded', function() {
+            const inputs = document.querySelectorAll('input');
+            inputs.forEach(input => {
+                input.addEventListener('focus', function() {
+                    this.style.transform = 'scale(1.02)';
+                });
+                
+                input.addEventListener('blur', function() {
+                    this.style.transform = 'scale(1)';
+                });
+            });
+        });
+    </script>
+</body>
+</html>
